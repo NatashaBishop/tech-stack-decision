@@ -55,7 +55,9 @@ AI models are exceptionally well-trained in Django because it is an established,
   Why: Since cPanel uses Linux-based PostgreSQL, installing PostgreSQL directly on a Windows/Mac machine can lead to version mismatches. Installing Docker Desktop allows me to spin up an identical local PostgreSQL database with a single terminal command.
 - Deployment Sync: GitHub Actions  
   Why: Do not upload files manually via cPanel file manager. I will set up a automated pipeline: when I push code to GitHub, GitHub will automatically securely deploy the updates to my cPanel hosting.
-- VectorDB - Adding vector search later, no re-design needed for PostgreSQL database. 
+- VectorDB - Adding vector search later, no re-design needed for PostgreSQL database.
+- 
+
 ### Choosing AI agents for my project
 Because I do not have a CTO, I need an autonomous AI agent that can look at the entire project directory, create database migrations and run tests (not just a basic chat window)  
 
@@ -74,7 +76,9 @@ Because I do not have a CTO, I need an autonomous AI agent that can look at the 
             ├─────────────┼──────────────────────────────────────────┤  
             │ Images      │ Cloudflare images automatic resizing     │  
             ├─────────────┼──────────────────────────────────────────┤  
-            │ Styling     │ Tailwind CSS (Compiled Locally via CLI)  │  
+            │ Styling     │ Tailwind CSS (Compiled Locally via CLI)  │
+            ├─────────────┼──────────────────────────────────────────┤  
+            │ Search      │ VectorDB                                 │   
             └─────────────┴──────────────────────────────────────────┘
 
 
