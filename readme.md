@@ -56,7 +56,9 @@ AI models are exceptionally well-trained in Django because it is an established,
 - Deployment Sync: GitHub Actions  
   Why: Do not upload files manually via cPanel file manager. I will set up a automated pipeline: when I push code to GitHub, GitHub will automatically securely deploy the updates to my cPanel hosting.
 - VectorDB - Adding vector search later, no re-design needed for PostgreSQL database.
-- 
+- Django Ninja for APIs.
+
+            No special setup required on cPanel: Once Django app is running via cPanel's Setup Python App tool, you just activate your virtual environment in the cPanel Terminal, run pip install django-ninja, and mount your NinjaAPI router in urls.py.
 
 ### Choosing AI agents for my project
 Because I do not have a CTO, I need an autonomous AI agent that can look at the entire project directory, create database migrations and run tests (not just a basic chat window)  
